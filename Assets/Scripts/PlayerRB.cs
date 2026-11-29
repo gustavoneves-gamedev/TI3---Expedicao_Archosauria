@@ -68,6 +68,10 @@ public class PlayerRB : MonoBehaviour
     public Tablet tablet;
     public GameObject tabletScreen;
 
+    [Header("ANIMATION")]
+    public Animator anim;
+    public float runSpeed = 20f;
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();

@@ -11,15 +11,16 @@ public class PlayerRB : MonoBehaviour
     public bool canMove = true;
 
     public GameObject defaltCamera;
-    
+
 
 
     [Header("WALK")]
     //public float rotateSpeed = 130f;
-    public float walkSpeed = 12f;
+    public float walkSpeed = 8f;
+    public float runSpeed = 16f;
     public float jumpHeight = 2.5f; // isso aq é do character controller não é mais usado deixei ai pq tem uns negocio q vc fez q tao chamando ele se tirar vai dar erro
     private Vector3 dir;
-    
+
 
     [Header("JUMP")]
     [SerializeField] private bool possibleJump;
@@ -68,15 +69,16 @@ public class PlayerRB : MonoBehaviour
     public Tablet tablet;
     public GameObject tabletScreen;
 
-    [Header("ANIMATION")]
-    public Animator anim;
-    public float runSpeed = 20f;
+    [Header("ANIMATION")] 
+    public Animator anim; 
+    
 
     void Start()
     {
         rb = GetComponent<Rigidbody>();
         rb.freezeRotation = true;
         tablet = GetComponent<Tablet>();
+        if (anim == null) anim = GetComponentInChildren<Animator>();
         GameController.gameController.player = this;
         // surfaceLayer = LayerMask.GetMask("Ground" + "Obstacle" + "Wall");
         obstacleLayer = LayerMask.GetMask("Obstacle");
@@ -88,6 +90,7 @@ public class PlayerRB : MonoBehaviour
         {
             dir = Vector3.zero;
             rb.linearVelocity = Vector3.zero;
+            anim.SetFloat("Speed", 0f);
             return;
         }
 
@@ -104,7 +107,7 @@ public class PlayerRB : MonoBehaviour
                 GameController.gameController.uiController.FreeCursor(false);
             }
 
-        }         
+        }
 
 
         if (PossibleJump() && rb.linearVelocity.y <= 0.1f)
@@ -120,13 +123,16 @@ public class PlayerRB : MonoBehaviour
         {
             rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
             rb.AddForce(jumpForce, ForceMode.Impulse);
+            anim.SetTrigger("Jump");
 
             coyoteTimer = 0f;
             isClimbing = false;
             climbLockTimer = climbLock;
         }
 
-        if (!inParkour)Look();
+        UpdateAnim();
+
+        if (!inParkour) Look();
     }
 
     void FixedUpdate()
@@ -172,8 +178,8 @@ public class PlayerRB : MonoBehaviour
 
         rb.AddForce(gravityForce, ForceMode.Force);
 
-
-        Vector3 velocidadeAlvo = dir * walkSpeed;
+        bool running = Input.GetKey(KeyCode.LeftShift) && isMoving;
+        Vector3 velocidadeAlvo = dir * (running ? runSpeed : walkSpeed);
         rb.linearVelocity = new Vector3(velocidadeAlvo.x, rb.linearVelocity.y, velocidadeAlvo.z);
     }
 
@@ -188,7 +194,7 @@ public class PlayerRB : MonoBehaviour
         Vector3 velocidadeAlvo = sideParkour * h * walkSpeed;
         rb.linearVelocity = new Vector3(velocidadeAlvo.x, rb.linearVelocity.y, velocidadeAlvo.z);
 
-        
+
 
         //Vira para o lado em que anda
         if (h != 0)
@@ -216,6 +222,17 @@ public class PlayerRB : MonoBehaviour
             inParkour = false;
         }
     }
+
+    #region Animation
+
+    private void UpdateAnim()
+    {
+        Vector3 velHorizontal = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+        anim.SetFloat("Speed", velHorizontal.magnitude);
+        anim.SetBool("IsGrounded", possibleJump);
+    }
+
+    #endregion
 
     #region Investigation
 

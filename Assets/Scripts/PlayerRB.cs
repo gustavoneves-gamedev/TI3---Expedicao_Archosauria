@@ -199,15 +199,15 @@ public class PlayerRB : MonoBehaviour
     {
         if (ep)
         {
-            defaltCamera.gameObject.SetActive(!ep);
-            parkourCamera.gameObject.SetActive(ep);
+            defaltCamera.gameObject.SetActive(false);
+            parkourCamera.gameObject.SetActive(true);
             yield return new WaitForSeconds(0.5f);
             inParkour = true;
         }
         else
         {
-            defaltCamera.gameObject.SetActive(ep);
-            parkourCamera.gameObject.SetActive(!ep);
+            defaltCamera.gameObject.SetActive(true);
+            parkourCamera.gameObject.SetActive(false);
             yield return new WaitForSeconds(0.5f);
             inParkour = false;
         }
@@ -263,6 +263,7 @@ public class PlayerRB : MonoBehaviour
             Debug.Log("a");
 
             transform.position = GameController.gameController.lastSave;
+            StartCoroutine(EnterParkur(false));
         }
 
         if (other.CompareTag("Parkour"))
@@ -286,6 +287,7 @@ public class PlayerRB : MonoBehaviour
         if (collision.relativeVelocity.y >= deadlySpeed)
         {
             transform.position = GameController.gameController.lastSave;
+            StartCoroutine(EnterParkur(false));
         }
 
         if (collision.gameObject.tag == "SphereTrap")
@@ -293,6 +295,7 @@ public class PlayerRB : MonoBehaviour
             Debug.Log("c");
             //cc.enabled = false;
             transform.position = GameController.gameController.lastSave;
+            StartCoroutine(EnterParkur(false));
             //cc.enabled = true;
         }
 

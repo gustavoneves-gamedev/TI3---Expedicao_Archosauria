@@ -191,7 +191,7 @@ public class PlayerRB : MonoBehaviour
 
         rb.AddForce(gravityForce, ForceMode.Force);
 
-        Vector3 velocidadeAlvo = sideParkour * h * walkSpeed;
+        Vector3 velocidadeAlvo = sideParkour * h * runSpeed;
         rb.linearVelocity = new Vector3(velocidadeAlvo.x, rb.linearVelocity.y, velocidadeAlvo.z);
 
 

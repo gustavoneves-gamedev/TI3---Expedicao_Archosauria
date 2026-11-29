@@ -15,6 +15,7 @@ TagManager:
   - Blocker
   - Parkour
   - Pickaxe
+  - OutParkour
   layers:
   - Default
   - TransparentFX

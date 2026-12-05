@@ -39,7 +39,8 @@ public class Clue : MonoBehaviour
             choiceText.text = wrongAnswer;
         }
 
-        choiceResult.SetActive(true); 
+        choiceResult.SetActive(true);
+        //Debug.Log("Fui chamado: " + choiceResult);
     }
 
 
@@ -54,6 +55,8 @@ public class Clue : MonoBehaviour
             GameController.gameController.player.clueFocus = clueFocus;
             GameController.gameController.player.currentClue = clueCode;
             GameController.gameController.player.clue = this;
+
+            //Debug.Log("Fui chamado: " + choiceResult);
 
             if (clueCode == 0)
             {

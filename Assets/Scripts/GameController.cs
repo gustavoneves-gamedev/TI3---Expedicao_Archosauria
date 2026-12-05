@@ -75,4 +75,11 @@ public class GameController : MonoBehaviour
         lastSave = Save;
     }
 
+    public void CloseGame()
+    {
+        Debug.Log("Fechei o jogo");
+        Application.Quit();
+
+    }
+
 }

@@ -76,6 +76,7 @@ public class Player : MonoBehaviour
             fall = Mathf.Sqrt(jumpHeight * -2f * gravityValue);
             isClimbing = false;
             climbLockTimer = climbLock;
+            
         }
         else if (obstacleAhead && !isClimbing && climbLockTimer <= 0f)
         {

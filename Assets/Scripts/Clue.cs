@@ -33,10 +33,12 @@ public class Clue : MonoBehaviour
             //clueLog.SetActive(true);
             GameController.gameController.player.tablet.UpdateClues(clueCode);
             GameController.gameController.player.tablet.UpdateLog();
+            AnalyticsTest.Instance.AddAnalytics("Clue", "Right", clueCode + "-" + option);
         }
         else
         {
             choiceText.text = wrongAnswer;
+            AnalyticsTest.Instance.AddAnalytics("Clue", "Wrong", clueCode + "-" + option);
         }
 
         choiceResult.SetActive(true);

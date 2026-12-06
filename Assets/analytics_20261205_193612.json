@@ -1,0 +1,118 @@
+{
+    "data": [
+        {
+            "time": 0.8300305008888245,
+            "sender": "Game",
+            "track": "Start",
+            "value": "5/12/26 19:36"
+        },
+        {
+            "time": 4.355576515197754,
+            "sender": "Tablet",
+            "track": "Abrir",
+            "value": "1"
+        },
+        {
+            "time": 27.691499710083009,
+            "sender": "Pista",
+            "track": "Acerto",
+            "value": "0-0"
+        },
+        {
+            "time": 32.359989166259769,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 33.839988708496097,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 42.19998550415039,
+            "sender": "Player",
+            "track": "Item Coletado",
+            "value": "Pickaxe"
+        },
+        {
+            "time": 43.399986267089847,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 44.23998260498047,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 64.48612976074219,
+            "sender": "Pista",
+            "track": "Acerto",
+            "value": "1-0"
+        },
+        {
+            "time": 73.5981216430664,
+            "sender": "Pista",
+            "track": "Acerto",
+            "value": "2-1"
+        },
+        {
+            "time": 85.95996856689453,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 86.01996612548828,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 94.7399673461914,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 95.15996551513672,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 95.39996337890625,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 95.39996337890625,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 95.55996704101563,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 100.54324340820313,
+            "sender": "Pista",
+            "track": "Acerto",
+            "value": "3-1"
+        },
+        {
+            "time": 115.51448822021485,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        }
+    ]
+}

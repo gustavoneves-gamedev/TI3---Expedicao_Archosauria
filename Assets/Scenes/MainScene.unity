@@ -3377,6 +3377,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 35155476}
   m_CullTransparentMesh: 1
+--- !u!1 &35299269 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8099452110418883916, guid: a66bea42e34f37b4a9b9fe11e33ebd24, type: 3}
+  m_PrefabInstance: {fileID: 4114532871914801734}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &35541195
 GameObject:
   m_ObjectHideFlags: 0
@@ -33162,7 +33167,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -10.239929, y: 0.7891846}
+  m_AnchoredPosition: {x: -10.23999, y: 0.7891846}
   m_SizeDelta: {x: -320.4799, y: -112.9625}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &450060793
@@ -79868,7 +79873,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.39200002, y: 0.033274747}
   m_AnchorMax: {x: 0.6195844, y: 0.33227476}
-  m_AnchoredPosition: {x: -1.5, y: -1.5001717}
+  m_AnchoredPosition: {x: -1.5, y: -1.5001373}
   m_SizeDelta: {x: 1, y: 3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1138365258
@@ -93419,7 +93424,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 114}
+  m_AnchoredPosition: {x: 5, y: 114.000015}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1349542142
@@ -115402,12 +115407,25 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8567637613348872897, guid: a66bea42e34f37b4a9b9fe11e33ebd24, type: 3}
   m_PrefabInstance: {fileID: 4114532871914801734}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 35299269}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f3b7d185be38e594ea63683efefa09f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameController
+--- !u!114 &1654127972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35299269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4af792196f3d0d409494f1c87e14d34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnalyticsTest
+  data: []
 --- !u!1001 &1655258651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -149701,7 +149719,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8099452110418883916, guid: a66bea42e34f37b4a9b9fe11e33ebd24, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1654127972}
   m_SourcePrefab: {fileID: 100100000, guid: a66bea42e34f37b4a9b9fe11e33ebd24, type: 3}
 --- !u!33 &4131211929321082769
 MeshFilter:

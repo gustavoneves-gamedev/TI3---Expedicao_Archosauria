@@ -43,6 +43,7 @@ public class GameController : MonoBehaviour
     public void BeginGame()
     {
         isPlaying = true;
+        AnalyticsTest.Instance.AddAnalytics("Game", "Start", System.DateTime.Now.ToString("d/M/y HH:mm"));
     }
 
     public void PauseGame()
@@ -78,6 +79,8 @@ public class GameController : MonoBehaviour
     public void CloseGame()
     {
         Debug.Log("Fechei o jogo");
+        AnalyticsTest.Instance.AddAnalytics("Game", "Close", "1");
+        AnalyticsTest.Instance.Save();
         Application.Quit();
 
     }

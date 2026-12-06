@@ -1,0 +1,490 @@
+{
+    "data": [
+        {
+            "time": 0.2743462026119232,
+            "sender": "Game",
+            "track": "Start",
+            "value": "5/12/26 20:09"
+        },
+        {
+            "time": 1.114503026008606,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "1"
+        },
+        {
+            "time": 1.8230578899383546,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "2"
+        },
+        {
+            "time": 3.968700885772705,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "3"
+        },
+        {
+            "time": 14.459481239318848,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "4"
+        },
+        {
+            "time": 17.663352966308595,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "5"
+        },
+        {
+            "time": 17.739994049072267,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Trap"
+        },
+        {
+            "time": 20.152482986450197,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "6"
+        },
+        {
+            "time": 26.716154098510743,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "7"
+        },
+        {
+            "time": 34.23897171020508,
+            "sender": "Clue",
+            "track": "Right",
+            "value": "0-0"
+        },
+        {
+            "time": 37.10007095336914,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "8"
+        },
+        {
+            "time": 38.26872634887695,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "9"
+        },
+        {
+            "time": 39.78435134887695,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "10"
+        },
+        {
+            "time": 40.90890884399414,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "11"
+        },
+        {
+            "time": 41.89999771118164,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "12"
+        },
+        {
+            "time": 43.28988265991211,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "13"
+        },
+        {
+            "time": 44.85175704956055,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "14"
+        },
+        {
+            "time": 46.319984436035159,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 46.74433135986328,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "15"
+        },
+        {
+            "time": 47.89998245239258,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 48.28301239013672,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "16"
+        },
+        {
+            "time": 49.14969253540039,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "17"
+        },
+        {
+            "time": 50.91998291015625,
+            "sender": "Player",
+            "track": "Die",
+            "value": "Hole"
+        },
+        {
+            "time": 51.47722625732422,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "18"
+        },
+        {
+            "time": 53.66360855102539,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "19"
+        },
+        {
+            "time": 54.68418884277344,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "20"
+        },
+        {
+            "time": 56.061832427978519,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "21"
+        },
+        {
+            "time": 57.33663558959961,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "22"
+        },
+        {
+            "time": 58.475303649902347,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "23"
+        },
+        {
+            "time": 60.27997970581055,
+            "sender": "Player",
+            "track": "Item Coletado",
+            "value": "Pickaxe"
+        },
+        {
+            "time": 61.55032730102539,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "24"
+        },
+        {
+            "time": 62.813358306884769,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "25"
+        },
+        {
+            "time": 64.01956176757813,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "26"
+        },
+        {
+            "time": 65.25072479248047,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "27"
+        },
+        {
+            "time": 66.28246307373047,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "28"
+        },
+        {
+            "time": 67.2905502319336,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "29"
+        },
+        {
+            "time": 68.17825317382813,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "30"
+        },
+        {
+            "time": 69.30402374267578,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "31"
+        },
+        {
+            "time": 73.55303955078125,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "32"
+        },
+        {
+            "time": 74.45975494384766,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "33"
+        },
+        {
+            "time": 75.36859893798828,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "34"
+        },
+        {
+            "time": 76.2514419555664,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "35"
+        },
+        {
+            "time": 77.03978729248047,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "36"
+        },
+        {
+            "time": 78.01923370361328,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "37"
+        },
+        {
+            "time": 78.98854064941406,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "38"
+        },
+        {
+            "time": 79.77477264404297,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "39"
+        },
+        {
+            "time": 80.99567413330078,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "40"
+        },
+        {
+            "time": 85.46005249023438,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "41"
+        },
+        {
+            "time": 87.28888702392578,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "42"
+        },
+        {
+            "time": 90.93054962158203,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "43"
+        },
+        {
+            "time": 93.51777648925781,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "44"
+        },
+        {
+            "time": 93.8199691772461,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 93.89996337890625,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 94.51802825927735,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "45"
+        },
+        {
+            "time": 95.31806945800781,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "46"
+        },
+        {
+            "time": 96.03337097167969,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "47"
+        },
+        {
+            "time": 96.74225616455078,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "48"
+        },
+        {
+            "time": 97.766845703125,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "49"
+        },
+        {
+            "time": 98.47648620605469,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "50"
+        },
+        {
+            "time": 99.29214477539063,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "51"
+        },
+        {
+            "time": 100.07722473144531,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "52"
+        },
+        {
+            "time": 100.7490463256836,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "53"
+        },
+        {
+            "time": 101.42098236083985,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "54"
+        },
+        {
+            "time": 102.3643798828125,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "55"
+        },
+        {
+            "time": 102.63996124267578,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 103.08895874023438,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "56"
+        },
+        {
+            "time": 103.11996459960938,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 103.41996002197266,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 103.41996002197266,
+            "sender": "Parkour",
+            "track": "In",
+            "value": "1"
+        },
+        {
+            "time": 103.57996368408203,
+            "sender": "Parkour",
+            "track": "Out",
+            "value": "1"
+        },
+        {
+            "time": 104.29139709472656,
+            "sender": "Player",
+            "track": "Jump",
+            "value": "57"
+        },
+        {
+            "time": 107.86676025390625,
+            "sender": "Clue",
+            "track": "Wrong",
+            "value": "3-0"
+        },
+        {
+            "time": 110.21773529052735,
+            "sender": "Clue",
+            "track": "Right",
+            "value": "3-1"
+        },
+        {
+            "time": 111.12346649169922,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 111.48089599609375,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 111.63336944580078,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 111.80575561523438,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 111.9534912109375,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 112.1012191772461,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 112.23800659179688,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        },
+        {
+            "time": 112.3658447265625,
+            "sender": "Game",
+            "track": "Close",
+            "value": "1"
+        }
+    ]
+}

@@ -28,7 +28,7 @@ public class PlayerRB : MonoBehaviour
     public Vector3 jumpForce;
     public float coyoteTime = 0.12f;
     private float coyoteTimer;
-
+    private int jumps = 0;
     public float deadlySpeed = 30f;
 
     [Header("LOOK")]
@@ -100,11 +100,14 @@ public class PlayerRB : MonoBehaviour
             {
                 tabletScreen.gameObject.SetActive(true);
                 GameController.gameController.uiController.FreeCursor(true);
+                AnalyticsTest.Instance.AddAnalytics("Tablet", "Abrir", "1");
             }
             else
             {
                 tabletScreen.gameObject.SetActive(false);
                 GameController.gameController.uiController.FreeCursor(false);
+                AnalyticsTest.Instance.AddAnalytics("Tablet", "Fechar", "1");
+
             }
 
         }
@@ -128,6 +131,8 @@ public class PlayerRB : MonoBehaviour
             coyoteTimer = 0f;
             isClimbing = false;
             climbLockTimer = climbLock;
+            jumps++;
+            AnalyticsTest.Instance.AddAnalytics("Player", "Jump", jumps.ToString());
         }
 
         UpdateAnim();
@@ -277,12 +282,14 @@ public class PlayerRB : MonoBehaviour
             GameController.gameController.hasPickaxe = true;
             equipLogPickaxe.SetActive(true);
             Destroy(other.gameObject);
+            AnalyticsTest.Instance.AddAnalytics("Player", "Item Coletado", other.gameObject.name);
         }
 
         if (other.CompareTag("Hole"))
         {
             Debug.Log("a");
 
+            AnalyticsTest.Instance.AddAnalytics("Player", "Die", "Hole");
             transform.position = GameController.gameController.lastSave;
             StartCoroutine(EnterParkur(false));
         }
@@ -290,6 +297,7 @@ public class PlayerRB : MonoBehaviour
         if (other.CompareTag("Parkour"))
         {
             StartCoroutine(EnterParkur(true));
+            AnalyticsTest.Instance.AddAnalytics("Parkour", "In", "1");
             //defaltCamera.gameObject.SetActive(!defaltCamera.gameObject.activeSelf);
             //parkourCamera.gameObject.SetActive(!parkourCamera.gameObject.activeSelf);
             //inParkour = !inParkour;
@@ -297,6 +305,7 @@ public class PlayerRB : MonoBehaviour
         if (other.CompareTag("OutParkour"))
         {
             StartCoroutine(EnterParkur(false));
+            AnalyticsTest.Instance.AddAnalytics("Parkour", "Out", "1");
             //defaltCamera.gameObject.SetActive(!defaltCamera.gameObject.activeSelf);
             //parkourCamera.gameObject.SetActive(!parkourCamera.gameObject.activeSelf);
             //inParkour = !inParkour;
@@ -307,6 +316,7 @@ public class PlayerRB : MonoBehaviour
     {
         if (collision.relativeVelocity.y >= deadlySpeed)
         {
+            AnalyticsTest.Instance.AddAnalytics("Player", "Die", "Fall");
             transform.position = GameController.gameController.lastSave;
             StartCoroutine(EnterParkur(false));
         }
@@ -315,6 +325,7 @@ public class PlayerRB : MonoBehaviour
         {
             Debug.Log("c");
             //cc.enabled = false;
+            AnalyticsTest.Instance.AddAnalytics("Player", "Die", "Trap");
             transform.position = GameController.gameController.lastSave;
             StartCoroutine(EnterParkur(false));
             //cc.enabled = true;

@@ -35345,7 +35345,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.3
-  far clip plane: 400
+  far clip plane: 300
   field of view: 60
   orthographic: 0
   orthographic size: 5
@@ -142717,7 +142717,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.2754252
+      value: -1.426
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -142725,23 +142725,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.81658566
+      value: 0.80566496
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.07639926
+      value: 0.15347025
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.5696581
+      value: 0.5620397
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.053296857
+      value: -0.107062325
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 10.69
+      value: 21.57
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: af37f5e8fe77a9d4191ff0b5628d686e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y

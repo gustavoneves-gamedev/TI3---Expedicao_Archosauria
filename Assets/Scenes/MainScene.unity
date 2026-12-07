@@ -6952,6 +6952,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36445,6 +36449,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46120,6 +46128,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50947,6 +50959,74 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
   m_PrefabInstance: {fileID: 725446065}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &560585759
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 560585760}
+  - component: {fileID: 560585762}
+  - component: {fileID: 560585761}
+  m_Layer: 0
+  m_Name: Save (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &560585760
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560585759}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -252.61, y: 99.66, z: 155.16}
+  m_LocalScale: {x: 2, y: 10, z: 10}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2113337679}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &560585761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560585759}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bb1a972417b4924d9f0e572a073e797, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  minigame: {fileID: 0}
+  checkpointCode: 0
+--- !u!65 &560585762
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560585759}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &562573071
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74369,6 +74449,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -83598,6 +83682,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -85861,7 +85949,7 @@ Transform:
   m_GameObject: {fileID: 947681593}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -234, y: 59, z: -48.8}
+  m_LocalPosition: {x: -249.78, y: 94.35, z: -48.8}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -93741,7 +93829,8 @@ PrefabInstance:
       value: WallFragmente (16)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6726456437277385114, guid: 03086ef1aea45c6448fd0033886cf2c5, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1330583855083616485, guid: 03086ef1aea45c6448fd0033886cf2c5, type: 3}
       insertIndex: 2
@@ -98389,6 +98478,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -98579,6 +98672,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_Name
       value: PedraReta (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -101188,7 +101285,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.39200002, y: 0.033274747}
   m_AnchorMax: {x: 0.6195844, y: 0.33227476}
-  m_AnchoredPosition: {x: -1.4998169, y: -1.5000916}
+  m_AnchoredPosition: {x: -1.4998169, y: -1.5001068}
   m_SizeDelta: {x: 1, y: 3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1138365258
@@ -106864,6 +106961,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -108526,6 +108627,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_Name
       value: PedraReta (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -110542,6 +110647,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_Name
       value: PedraReta (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -151101,7 +151210,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_LocalScale.y
-      value: 12.432377
+      value: 71.28
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 124.9
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -151109,11 +151222,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 156.97517
+      value: 119.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -98.75187
+      value: -572.1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -151146,10 +151259,14 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: aa6e3c3dddb7d9b4c83e3d27d0e93a6f, type: 2}
+      objectReference: {fileID: 2100000, guid: 079b7382d883ada42848cd392e235f52, type: 2}
     - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_Name
       value: PedraReta (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -153201,6 +153318,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
       propertyPath: m_Name
       value: PedraReta (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -156417,7 +156538,7 @@ Transform:
   m_GameObject: {fileID: 1778886475}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -266.9, y: 169.7, z: -85.77}
+  m_LocalPosition: {x: -329.59, y: 166.31, z: -147.4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -177463,6 +177584,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -182972,71 +183097,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2078013915}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1001 &2078113242
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 12.432377
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -261.82504
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 159.77423
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -98.75187
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -6.1232535e-17
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.0000027567148
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -6.1232184e-17
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: aa6e3c3dddb7d9b4c83e3d27d0e93a6f, type: 2}
-    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
-      propertyPath: m_Name
-      value: PedraReta (1)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
 --- !u!1 &2078312686
 GameObject:
   m_ObjectHideFlags: 0
@@ -185183,6 +185243,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PedraReta (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a152ea109e19be547aad216f089a7c6a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -186162,8 +186226,9 @@ Transform:
   - {fileID: 915151446}
   - {fileID: 1308142840}
   - {fileID: 224201773}
-  - {fileID: 1280386175}
   - {fileID: 2001245193}
+  - {fileID: 1280386175}
+  - {fileID: 560585760}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2113570920
@@ -191238,5 +191303,4 @@ SceneRoots:
   - {fileID: 4553770}
   - {fileID: 317230183}
   - {fileID: 1082017868}
-  - {fileID: 2078113242}
   - {fileID: 1712812693}

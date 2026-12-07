@@ -11,7 +11,7 @@ public class UIController : MonoBehaviour
 
     [SerializeField] private GameObject[] tutorialMenus;
     [SerializeField] private GameObject clueChoiceMenu;
-    private int tutorialCounter;
+    private int currentTutorial;
 
     void Start()
     {
@@ -26,6 +26,7 @@ public class UIController : MonoBehaviour
     public void ShowTutorial(int x)
     {
         tutorialMenus[x].SetActive(true);
+        currentTutorial = x;
 
         if (!GameController.gameController.isPaused) GameController.gameController.PauseGame();
 
@@ -49,7 +50,8 @@ public class UIController : MonoBehaviour
         {
             tutorial.SetActive(false);
         }
-        GameController.gameController.uiController.FreeCursor(false);
+
+        if(currentTutorial != 2) GameController.gameController.uiController.FreeCursor(false);
         GameController.gameController.ResumeGame();
         
     }

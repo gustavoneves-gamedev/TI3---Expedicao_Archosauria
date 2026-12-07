@@ -49,7 +49,7 @@ public class UIController : MonoBehaviour
         {
             tutorial.SetActive(false);
         }
-
+        GameController.gameController.uiController.FreeCursor(false);
         GameController.gameController.ResumeGame();
         
     }

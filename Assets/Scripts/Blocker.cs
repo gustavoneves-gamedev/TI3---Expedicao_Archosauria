@@ -17,6 +17,7 @@ public class Blocker : MonoBehaviour
         else if (other.CompareTag("Player") && blockCode == 0 && !hasShow)
         {
             //GameController.gameController.hasKey = true;
+            GameController.gameController.uiController.FreeCursor(true);
             GameController.gameController.uiController.ShowTutorial(3);
             hasShow = true;
         }
